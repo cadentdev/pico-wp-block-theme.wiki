@@ -36,6 +36,9 @@ Got any book recommendations?</p>
 <p>Proudly powered by <a href="https://wordpress.org/">WordPress</a></p>
 ```
 
+This page looks like the following screenshot (Firefox on Pop OS):
+
+![Screenshot 2023-09-26 at 10-58-19 my-example-site test](https://github.com/cadentcom/pico-theme/assets/37887507/ad437d60-ee52-44b7-8c76-68d2cdf70943)
 
 But if we View Source, here's what we actually see:
 
